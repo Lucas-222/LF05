@@ -5,7 +5,9 @@ import helper.Service;
 public class Palindrom {
 
     static void main() {
-        String word = Service.readString("Wort: ");
+        String word = Service.readString("Wort: ").trim();
+
+        // reverses the second half of the input and checks if it is equal to the first half
         String reversed = reverse(((word.length() - 1) / 2), "", word.toLowerCase().substring(word.length() / 2));
 
         System.out.println((!word.toLowerCase().substring(0, (word.length() + 1) / 2).equals(reversed) ? "Kein " : "") + "Palindrom");
