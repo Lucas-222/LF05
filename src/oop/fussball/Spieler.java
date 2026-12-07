@@ -70,11 +70,11 @@ public class Spieler {
     public String toString() {
         return
                 "Name: " + name +
-                "Alter: " + alter +
-                "Stärke (1-10): " + staerke +
-                "Torschuss (1-10): " + torschuss +
-                "Motivation (1-10): " + motivation +
-                "Tore: " + tore
+                "\nAlter: " + alter +
+                "\nStärke (1-10): " + staerke +
+                "\nTorschuss (1-10): " + torschuss +
+                "\nMotivation (1-10): " + motivation +
+                "\nTore: " + tore
         ;
     }
 }
