@@ -25,4 +25,11 @@ public abstract class Person {
         this.alter = alter;
     }
 
+    @Override
+    public String toString() {
+        return
+                "Name: " + name +
+                "\nAlter: " + alter
+        ;
+    }
 }

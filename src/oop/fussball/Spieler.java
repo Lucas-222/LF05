@@ -68,8 +68,7 @@ public class Spieler extends Person {
     @Override
     public String toString() {
         return
-                "Name: " + name +
-                "\nAlter: " + alter +
+                super.toString() +
                 "\nStärke (1-10): " + staerke +
                 "\nTorschuss (1-10): " + torschuss +
                 "\nMotivation (1-10): " + motivation +

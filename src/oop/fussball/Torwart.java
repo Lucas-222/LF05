@@ -20,8 +20,7 @@ public class Torwart extends Spieler {
     @Override
     public String toString() {
         return
-                "Name: " + getName() +
-                "\nAlter: " + getAlter() +
+                super.toString() +
                 "\nStärke (1-10): " + getStaerke() +
                 "\nMotivation (1-10): " + getMotivation() +
                 "\nReaktion (1-10): " + reaktion

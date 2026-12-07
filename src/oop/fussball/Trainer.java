@@ -38,8 +38,7 @@ public class Trainer extends Person {
     @Override
     public String toString() {
         return
-                "Name: " + name +
-                "\nAlter: " + alter +
+                super.toString() +
                 "\nErfahrung (1-10): " + erfahrung
         ;
     }
