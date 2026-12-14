@@ -2,8 +2,6 @@ package oop.fussball;
 
 public class Spieler extends Person {
 
-    private String name;
-    private int alter;
     private int staerke;
     private int torschuss;
     private int motivation;
@@ -17,20 +15,8 @@ public class Spieler extends Person {
         this.tore = tore;
     }
 
-    public String getName() {
-        return name;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }
-
-    public int getAlter() {
-        return alter;
-    }
-
-    public void setAlter(int alter) {
-        this.alter = alter;
+    public void addTor() {
+        tore += 1;
     }
 
     public int getStaerke() {

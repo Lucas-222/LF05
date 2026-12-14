@@ -46,8 +46,12 @@ public class Programm {
         // Spiel
         Spiel spiel = new Spiel(mannschaft1, mannschaft2);
 
+        // Gameplay
+        Gameplay.spielen(spiel);
+
         // Ausgabe
         System.out.println(spiel);
+
 
     }
 
