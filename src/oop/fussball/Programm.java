@@ -44,13 +44,11 @@ public class Programm {
         Mannschaft mannschaft2 = new Mannschaft("Mannschaft 2", trainer2, torwart2, spieler2);
 
         // Spiel
-        Spiel spiel = new Spiel(mannschaft1, mannschaft2, new StringBuilder());
+        Spiel spiel = new Spiel(mannschaft1, mannschaft2);
 
         // Ausgabe
         System.out.println(spiel);
 
     }
-
-
 
 }

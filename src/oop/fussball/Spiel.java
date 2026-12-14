@@ -1,35 +1,23 @@
 package oop.fussball;
 
 public class Spiel {
-    private Mannschaft heimMannschaft;
-    private Mannschaft gastMannschaft;
-    private StringBuilder spielverlauf;
+    private final Mannschaft heimMannschaft;
+    private final Mannschaft gastMannschaft;
+    private final StringBuilder spielverlauf;
 
-    public Spiel(Mannschaft heimMannschaft, Mannschaft gastMannschaft, StringBuilder spielverlauf) {
+    public Spiel(Mannschaft heimMannschaft, Mannschaft gastMannschaft) {
         this.heimMannschaft = heimMannschaft;
         this.gastMannschaft = gastMannschaft;
-        this.spielverlauf = spielverlauf;
-    }
-
-    public Mannschaft getHeimMannschaft() {
-        return heimMannschaft;
-    }
-
-    public Mannschaft getGastMannschaft() {
-        return gastMannschaft;
-    }
-
-    public StringBuilder getSpielverlauf() {
-        return spielverlauf;
+        this.spielverlauf = new StringBuilder();
     }
 
     @Override
     public String toString() {
         return
                 "Spiel:\n" +
-                "\nHeim Mannschaft: \n" + getHeimMannschaft() +
-                "Gast Mannschaft: \n" + getGastMannschaft() +
-                "Spielverlauf: " + getSpielverlauf()
+                "\nHeim Mannschaft: \n" + heimMannschaft +
+                "Gast Mannschaft: \n" + gastMannschaft +
+                "Spielverlauf: " + spielverlauf
         ;
     }
 
